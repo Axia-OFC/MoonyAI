@@ -25,7 +25,7 @@ A diferencia de otros asistentes que son solo una página web envuelta en una ap
 
 | Modo Morado | Modo Oscuro AMOLED | Ajustes y Memoria |
 | :---: | :---: | :---: |
-| <img src="AQUÍ_LINK_IMAGEN_MORADA" width="220"/> | <img src="AQUÍ_LINK_IMAGEN_AMOLED" width="220"/> | <img src="AQUÍ_LINK_IMAGEN_AJUSTES" width="220"/> |
+| <img src="https://github.com/user-attachments/assets/98df935b-8a79-49ad-85fd-9faac76fbf59" width="240"/> | <img src="https://github.com/user-attachments/assets/022e12c4-c845-48f8-908a-e0b0feb34109" width="220"/> | <img src="https://github.com/user-attachments/assets/c84fd12c-fab7-4e93-9805-a581c0318296" width="220"/> |
 
 ### Próximos pasos
 
